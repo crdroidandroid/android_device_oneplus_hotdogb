@@ -5,8 +5,9 @@
     "branch": "16.0"
   },
   {
-    "repository": "frazerecho/proprietary_vendor_oneplus_hotdogb",
+    "repository": "crdroidandroid/proprietary_vendor_oneplus_hotdogb",
     "target_path": "vendor/oneplus/hotdogb",
-    "branch": "16.0"
+    "branch": "16.0",
+    "remote": "crdroid-gitlab"
   }
 ]
