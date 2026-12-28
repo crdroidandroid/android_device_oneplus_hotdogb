@@ -27,4 +27,7 @@
     <!-- Location on the screen of the center of the physical power button. -->
     <dimen name="physical_power_button_center_screen_location_y">937px</dimen>
 
+    <!-- Reducing margin bottom to display charging infos below the udfps icon -->
+    <dimen name="keyguard_indication_margin_bottom">15dp</dimen>
+
 </resources>
